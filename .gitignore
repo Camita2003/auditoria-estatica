@@ -1,0 +1,21 @@
+# Build results
+bin/
+obj/
+
+# Visual Studio / VS Code
+.vscode/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+
+# .NET
+*.user
+*.suo
+
+# Compilados
+*.exe
+*.dll
+*.pdb

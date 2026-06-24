@@ -1,0 +1,28 @@
+name: Auditoria Estatica
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "8.0.x"
+
+      - name: Restore
+        run: dotnet restore DemoAuditApp
+
+      - name: Build
+        run: dotnet build DemoAuditApp --no-restore
+
+      - name: Ejecutar Auditoria
+        shell: pwsh
+        run: ./audit-script.ps1
