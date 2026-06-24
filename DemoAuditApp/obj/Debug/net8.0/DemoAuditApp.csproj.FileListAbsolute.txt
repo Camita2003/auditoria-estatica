@@ -1,0 +1,14 @@
+E:\actividad 10\DemoAuditApp\bin\Debug\net8.0\DemoAuditApp.exe
+E:\actividad 10\DemoAuditApp\bin\Debug\net8.0\DemoAuditApp.deps.json
+E:\actividad 10\DemoAuditApp\bin\Debug\net8.0\DemoAuditApp.runtimeconfig.json
+E:\actividad 10\DemoAuditApp\bin\Debug\net8.0\DemoAuditApp.dll
+E:\actividad 10\DemoAuditApp\bin\Debug\net8.0\DemoAuditApp.pdb
+E:\actividad 10\DemoAuditApp\obj\Debug\net8.0\DemoAuditApp.GeneratedMSBuildEditorConfig.editorconfig
+E:\actividad 10\DemoAuditApp\obj\Debug\net8.0\DemoAuditApp.AssemblyInfoInputs.cache
+E:\actividad 10\DemoAuditApp\obj\Debug\net8.0\DemoAuditApp.AssemblyInfo.cs
+E:\actividad 10\DemoAuditApp\obj\Debug\net8.0\DemoAuditApp.csproj.CoreCompileInputs.cache
+E:\actividad 10\DemoAuditApp\obj\Debug\net8.0\DemoAuditApp.dll
+E:\actividad 10\DemoAuditApp\obj\Debug\net8.0\refint\DemoAuditApp.dll
+E:\actividad 10\DemoAuditApp\obj\Debug\net8.0\DemoAuditApp.pdb
+E:\actividad 10\DemoAuditApp\obj\Debug\net8.0\DemoAuditApp.genruntimeconfig.cache
+E:\actividad 10\DemoAuditApp\obj\Debug\net8.0\ref\DemoAuditApp.dll
